@@ -1,0 +1,77 @@
+{
+  "sha256_test": "d7c3189dbf384e832363a03e16d4fb2ee902fcadd4a823e1887ebbbcd219a30c",
+  "risultati": {
+    "base": {
+      "passano": 25,
+      "tutti_vincoli": 113,
+      "totale": 1242,
+      "copie": 751,
+      "arresti": {
+        "limite_nuovi_token": 1028,
+        "<|bos|>": 214
+      },
+      "passano_per_famiglia": {
+        "smol": 25
+      },
+      "totale_per_famiglia": {
+        "smol": 1242
+      },
+      "ce": 2.1477839636482825
+    },
+    "sft": {
+      "passano": 787,
+      "tutti_vincoli": 791,
+      "totale": 1242,
+      "copie": 6,
+      "arresti": {
+        "<|assistant_end|>": 1237,
+        "limite_nuovi_token": 5
+      },
+      "passano_per_famiglia": {
+        "smol": 787
+      },
+      "totale_per_famiglia": {
+        "smol": 1242
+      },
+      "ce": 1.1329358421064954
+    },
+    "formati-v4": {
+      "passano": 819,
+      "tutti_vincoli": 825,
+      "totale": 1242,
+      "copie": 6,
+      "arresti": {
+        "<|assistant_end|>": 1230,
+        "limite_nuovi_token": 12
+      },
+      "passano_per_famiglia": {
+        "smol": 819
+      },
+      "totale_per_famiglia": {
+        "smol": 1242
+      },
+      "ce": 1.2018965784667972
+    }
+  },
+  "delta": {
+    "differenza_pp": 61.35265700483092,
+    "ic95_pp": [
+      58.615136876006446,
+      64.09017713365539
+    ]
+  },
+  "delta_v4_base": {
+    "differenza_pp": 63.92914653784219,
+    "ic95_pp": [
+      61.27214170692431,
+      66.66666666666666
+    ]
+  },
+  "delta_v4_v3": {
+    "differenza_pp": 2.576489533011272,
+    "ic95_pp": [
+      0.48309178743961345,
+      4.669887278582931
+    ]
+  }
+}

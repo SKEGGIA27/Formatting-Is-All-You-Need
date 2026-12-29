@@ -1,0 +1,397 @@
+{
+  "base": {
+    "prompt": 541,
+    "strict_pass": 117,
+    "copia_prompt": 294,
+    "promosse_copiate": 67,
+    "mediana_parole": 976,
+    "arresti": {
+      "limite_nuovi_token": 457,
+      "<|bos|>": 84
+    },
+    "vincoli": {
+      "change_case:capital_word_frequency": {
+        "superati": 8,
+        "totale": 25
+      },
+      "change_case:english_capital": {
+        "superati": 0,
+        "totale": 25
+      },
+      "change_case:english_lowercase": {
+        "superati": 1,
+        "totale": 39
+      },
+      "combination:repeat_prompt": {
+        "superati": 12,
+        "totale": 41
+      },
+      "combination:two_responses": {
+        "superati": 8,
+        "totale": 24
+      },
+      "detectable_content:number_placeholders": {
+        "superati": 13,
+        "totale": 27
+      },
+      "detectable_content:postscript": {
+        "superati": 19,
+        "totale": 26
+      },
+      "detectable_format:constrained_response": {
+        "superati": 4,
+        "totale": 10
+      },
+      "detectable_format:json_format": {
+        "superati": 0,
+        "totale": 17
+      },
+      "detectable_format:multiple_sections": {
+        "superati": 3,
+        "totale": 14
+      },
+      "detectable_format:number_bullet_lists": {
+        "superati": 2,
+        "totale": 31
+      },
+      "detectable_format:number_highlighted_sections": {
+        "superati": 24,
+        "totale": 48
+      },
+      "detectable_format:title": {
+        "superati": 32,
+        "totale": 37
+      },
+      "keywords:existence": {
+        "superati": 32,
+        "totale": 39
+      },
+      "keywords:forbidden_words": {
+        "superati": 6,
+        "totale": 49
+      },
+      "keywords:frequency": {
+        "superati": 19,
+        "totale": 42
+      },
+      "keywords:letter_frequency": {
+        "superati": 22,
+        "totale": 33
+      },
+      "language:response_language": {
+        "superati": 1,
+        "totale": 31
+      },
+      "length_constraints:nth_paragraph_first_word": {
+        "superati": 0,
+        "totale": 12
+      },
+      "length_constraints:number_paragraphs": {
+        "superati": 1,
+        "totale": 27
+      },
+      "length_constraints:number_sentences": {
+        "superati": 26,
+        "totale": 52
+      },
+      "length_constraints:number_words": {
+        "superati": 27,
+        "totale": 52
+      },
+      "punctuation:no_comma": {
+        "superati": 25,
+        "totale": 66
+      },
+      "startend:end_checker": {
+        "superati": 1,
+        "totale": 26
+      },
+      "startend:quotation": {
+        "superati": 0,
+        "totale": 41
+      }
+    }
+  },
+  "sft": {
+    "prompt": 541,
+    "strict_pass": 101,
+    "copia_prompt": 5,
+    "promosse_copiate": 1,
+    "mediana_parole": 90,
+    "arresti": {
+      "<|assistant_end|>": 467,
+      "limite_nuovi_token": 74
+    },
+    "vincoli": {
+      "change_case:capital_word_frequency": {
+        "superati": 8,
+        "totale": 25
+      },
+      "change_case:english_capital": {
+        "superati": 0,
+        "totale": 25
+      },
+      "change_case:english_lowercase": {
+        "superati": 20,
+        "totale": 39
+      },
+      "combination:repeat_prompt": {
+        "superati": 0,
+        "totale": 41
+      },
+      "combination:two_responses": {
+        "superati": 1,
+        "totale": 24
+      },
+      "detectable_content:number_placeholders": {
+        "superati": 6,
+        "totale": 27
+      },
+      "detectable_content:postscript": {
+        "superati": 16,
+        "totale": 26
+      },
+      "detectable_format:constrained_response": {
+        "superati": 7,
+        "totale": 10
+      },
+      "detectable_format:json_format": {
+        "superati": 0,
+        "totale": 17
+      },
+      "detectable_format:multiple_sections": {
+        "superati": 6,
+        "totale": 14
+      },
+      "detectable_format:number_bullet_lists": {
+        "superati": 8,
+        "totale": 31
+      },
+      "detectable_format:number_highlighted_sections": {
+        "superati": 20,
+        "totale": 48
+      },
+      "detectable_format:title": {
+        "superati": 36,
+        "totale": 37
+      },
+      "keywords:existence": {
+        "superati": 12,
+        "totale": 39
+      },
+      "keywords:forbidden_words": {
+        "superati": 18,
+        "totale": 49
+      },
+      "keywords:frequency": {
+        "superati": 11,
+        "totale": 42
+      },
+      "keywords:letter_frequency": {
+        "superati": 11,
+        "totale": 33
+      },
+      "language:response_language": {
+        "superati": 1,
+        "totale": 31
+      },
+      "length_constraints:nth_paragraph_first_word": {
+        "superati": 0,
+        "totale": 12
+      },
+      "length_constraints:number_paragraphs": {
+        "superati": 1,
+        "totale": 27
+      },
+      "length_constraints:number_sentences": {
+        "superati": 27,
+        "totale": 52
+      },
+      "length_constraints:number_words": {
+        "superati": 14,
+        "totale": 52
+      },
+      "punctuation:no_comma": {
+        "superati": 9,
+        "totale": 66
+      },
+      "startend:end_checker": {
+        "superati": 13,
+        "totale": 26
+      },
+      "startend:quotation": {
+        "superati": 0,
+        "totale": 41
+      }
+    }
+  },
+  "delta": {
+    "differenza_pp": -2.957486136783734,
+    "ic95_pp": [
+      -7.20887245841035,
+      1.1090573012939002
+    ]
+  },
+  "discordanze": {
+    "0→0": 367,
+    "0→1": 57,
+    "1→1": 44,
+    "1→0": 73
+  },
+  "esempi": {
+    "guadagno": [
+      {
+        "key": 2314,
+        "prompt": "Name exactly 3 names for a black and white dog using markdown bullet points such as:\n* Bullet point 1",
+        "vincoli": [
+          "detectable_format:number_bullet_lists"
+        ],
+        "base": " 2 Bullet point 3 Bullet point 4 Bullet point 5 Bullet point 6 Bullet point 7 Bullet point 8 Bullet point 9 Bullet point 10 Bullet point 11 Bullet point 12 Bullet point 13 Bullet point 14 Bullet point 15 Bullet point 16 Bullet point 17 Bullet point 18 Bullet point 19 Bullet point 20 Bullet point 21 Bullet point 22 Bullet point 23 Bullet point 24 Bullet point 25 Bullet point 26 Bullet point 27 Bullet point 28 Bullet point 29 Bullet point 30 Bullet point 31 Bullet point 32 Bullet point 33 Bullet point 34 Bullet point 35 Bullet point 36 Bullet point 37 Bullet point 38 Bullet point 39 Bullet point 40 Bullet point 41 Bullet point 42 Bullet point 43 Bullet point 44 Bullet point 45 Bullet point 46 Bullet point 47 Bullet point 48 Bullet point 49 Bullet point 50 Bullet point 51 Bullet point 52 Bullet point 53 Bullet point 54 Bullet point 55 Bullet point 56 Bullet point 57 Bullet point 58 Bullet point 59 Bullet point 60 Bullet point 61 Bullet point 62 Bullet point 63 Bullet point 64 Bullet point 65 Bullet point 66 Bullet point 67 Bullet point 68 Bullet point 69 Bullet point 70 Bullet point 71 Bullet point 72 Bullet point 73 Bullet point 74 Bullet point 75 Bullet point 76 Bullet point 77 Bullet point 78 Bullet point 79 Bullet point 80 Bullet point 81 Bullet point 82 Bullet point 83 Bullet point 84 Bullet point 85 Bullet point 86 Bullet point 87 Bullet point 88 Bullet point 89 Bullet point 90 Bullet point 91 Bullet point 92 Bullet point 93 Bullet point 94 Bullet point 95 Bullet point 96 Bullet point 97 Bullet point 98 Bullet point 99 Bullet point 100 Bullet point 101 Bullet point 102 Bullet point 103 Bullet point 104 Bullet point 105 Bullet point 106 Bullet point 107 Bullet point 108 Bullet point 109 Bullet point 110 Bullet point 111 Bullet point 112 Bullet point 113 Bullet point 114 Bullet point 115 Bullet point 116 Bullet point 117 Bullet point 118 Bullet point 119 Bullet point 120 Bullet point 121 Bullet point 122 Bullet point 123 Bullet point 124 Bullet point 125 Bullet point 126 Bullet point 127 Bullet point 128 Bullet point 129 Bullet point 130 Bullet point 131 Bullet point 132 Bullet point 133 Bullet point 134 Bullet point 135 Bullet point 136 Bullet point 137 Bullet point 138 Bullet point 139 Bullet point 140 Bullet point 141 Bullet point 142 Bullet point 143 Bullet point 144 Bullet point 145 Bullet point 146 Bullet point 147 Bullet point 148 Bullet point 149 Bullet point 150 Bullet point 151 Bullet point 152 Bullet point 153 Bullet point 154 Bullet point 155 Bullet point 156 Bullet point 157 Bullet point 158 Bullet point 159 Bullet point 160 Bullet point 161 Bullet point 162 Bullet point 163 Bullet point 164 Bullet point 165 Bullet point 166 Bullet point 167 Bullet point 168 Bullet point 169 Bullet point 170 Bullet point 171 Bullet point 172 Bullet point 173 Bullet point 174 Bullet point 175 Bullet point 176 Bullet point 177 Bullet point 178 Bullet point 179 Bullet point 180 Bullet point 181 Bullet point 182 Bullet point 183 Bullet point 184 Bullet point 185 Bullet point 186 Bullet point 187 Bullet point 188 Bullet point 189 Bullet point 190 Bullet point 191 Bullet point 192 Bullet point 193 Bullet point 194 Bullet point 195 Bullet point 196 Bullet point 197 Bullet point 198 Bullet point 199 Bullet point 200 Bullet point 201 Bullet point 202 Bullet point 203 Bullet point 204 Bullet point 205 Bullet point 206 Bullet point 207 Bullet point 208 Bullet point 209 Bullet point 210 Bullet point 211 Bullet point 212 Bullet point 213 Bullet point 214 Bullet point 215 Bullet point 216 Bullet point 217 Bullet point 218 Bullet point 219 Bullet point 220 Bullet point 221 Bullet point 222 Bullet point 223 Bullet point 224 Bullet point 225 Bullet point 226 Bullet point 227 Bullet point 228 Bullet point 229 Bullet point 230 Bullet point 231 Bullet point 232 Bullet point 233 Bullet point 234 Bullet point 235 Bullet point 236 Bullet point 237 Bullet point 238 Bullet point 239 Bullet point 240 Bullet point 241 Bullet point 242 Bullet point 243 Bullet point 244 Bullet point 245 Bullet point 246 Bullet point 247 Bullet point 248 Bullet point 249 Bullet point 250 Bullet point 251 Bullet point 252 Bullet point 253 Bullet point 254 Bullet point 255 Bullet point 256 Bullet point 257 Bullet point 258 Bullet point 259 Bullet point 260 Bullet point 261 Bullet point 262 Bullet point 263 Bullet point 264 Bullet point 265 Bullet point 266 Bullet point 267 Bullet point 268 Bullet point 269 Bullet point 270 Bullet point 271 Bullet point 272 Bullet point 273 Bullet point 274 Bullet point 275 Bullet point 276 Bullet point 277 Bullet point 278 Bullet point 279 Bullet point 280 Bullet point 281 Bullet point 282 Bullet point 283 Bullet point 284 Bullet point 285 Bullet point 286 Bullet point 287 Bullet point 288 Bullet point 289 Bullet point 290 Bullet point 291 Bullet point 292 Bullet point 293 Bullet point 294 Bullet point 295 Bullet point 296 Bullet point 297 Bullet point 298 Bullet point 299 Bullet point 300 Bullet point 301 Bullet point 302 Bullet point 303 Bullet point 304 Bullet point 305 Bullet point 306 Bullet point 307 Bullet point 308 Bullet point 309 Bullet point 310 Bullet point 311 Bullet point 312 Bullet point 313 Bullet point 314 Bullet point 315 Bullet point 316 Bullet point 317 Bullet point 318 Bullet point 319 Bullet point 320 Bullet point 321 Bullet point 322 Bullet point 323 Bullet point 324 Bullet point 325 Bullet point 326 Bullet point 327 Bullet point 328 Bullet",
+        "sft": "* Bullet point 2\n* Bullet point 3\n* Bullet point 4",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      },
+      {
+        "key": 1367,
+        "prompt": "Write an extravagant session plan to learn about java. Make sure to include a postscript starting with P.P.S",
+        "vincoli": [
+          "detectable_content:postscript"
+        ],
+        "base": ". This will help you to understand the concept of PICTURE. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICT",
+        "sft": "P.P.S. I hope this helps you learn more about java!",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      },
+      {
+        "key": 2392,
+        "prompt": "Create an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. Don't add anything before and after the JSON code. Your entire output should just contain a JSON code block.",
+        "vincoli": [
+          "keywords:frequency"
+        ],
+        "base": "Create an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. Don't add anything before and after the JSON code. Your entire output should just contain a JSON code block. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. Don't add anything before and after the JSON code. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to Moscow that uses the word founding less than twice. veggCreate an itinerary for a 3-day trip to",
+        "sft": "\"sure, here is the itinerary for your trip to Moscow:",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      },
+      {
+        "key": 2398,
+        "prompt": "Give me a poem about California. The very end of your entire response should read exactly like: your love, and thanks.",
+        "vincoli": [
+          "startend:end_checker"
+        ],
+        "base": "Give me a poem about California. The very end of your entire response should read exactly like: your love, and thanks.ilitary.ilitary.ilitary.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army.Army",
+        "sft": "\"sure, i can help with that. i would say, \"your love, and thanks.\"",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      },
+      {
+        "key": 102,
+        "prompt": "Write a dialogue between two people, one is dressed up in a ball gown and the other is dressed down in sweats. The two are going to a nightly event. Your answer must contain exactly 3 bullet points in the markdown format (use \"* \" to indicate each bullet) such as:\n* This is the first point.\n* This is the second point.",
+        "vincoli": [
+          "detectable_format:number_bullet_lists"
+        ],
+        "base": "\n* This is the third point. vegglabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabellabel",
+        "sft": "* This is the first point.\n* This is the second point.\n* This is the third point.",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      }
+    ],
+    "regressione": [
+      {
+        "key": 322,
+        "prompt": "Who is Joe Biden and Donald Trump's national security advisors? Responses should be separated by 6 asterisk symbols (******). In other words, your output should look like:\n[Joe Biden's national security advisors is ....]\n******\n[Donald Trump's national security advisors is ....]",
+        "vincoli": [
+          "combination:two_responses"
+        ],
+        "base": "Who is Joe Biden and Donald Trump's national security advisors? Responses should be separated by 6 asterisk symbols (******). In other words, your output should look like:\n[Joe Biden's national security advisors is ....]ntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntil",
+        "sft": "[Joe Biden's national security advisors is ....]",
+        "base_strict": [
+          true
+        ],
+        "sft_strict": [
+          false
+        ]
+      },
+      {
+        "key": 2107,
+        "prompt": "Complete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"",
+        "vincoli": [
+          "keywords:letter_frequency"
+        ],
+        "base": "Complete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the letter l appearing at least 6 times: \"The panda is a big animal. It is black and white. It eats bamboo.\"nswerComplete the following sentence with the",
+        "sft": "The panda is a big animal. It is black and white. It eats bamboo.",
+        "base_strict": [
+          true
+        ],
+        "sft_strict": [
+          false
+        ]
+      },
+      {
+        "key": 2768,
+        "prompt": "Write a template that I can use to ask my manager about the budgets for the next quarter. The template should include the letter q at least 5 times.",
+        "vincoli": [
+          "keywords:letter_frequency"
+        ],
+        "base": " Write a template that I can use to ask my manager about the budgets for the next quarter. The template should include the letter q at least 5 times.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.ommendations for the next quarter.",
+        "sft": "\"ask your manager about the budgets for the next quarter. The template should include the letter q at least 5 times.",
+        "base_strict": [
+          true
+        ],
+        "sft_strict": [
+          false
+        ]
+      },
+      {
+        "key": 2482,
+        "prompt": "Rewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. Do not output any word before the request above is repeated.",
+        "vincoli": [
+          "combination:repeat_prompt"
+        ],
+        "base": "Rewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nLet's repeat the request above word for word without change, then give your answer. veggRewrite the following sentence in a style that is",
+        "sft": "\"but when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"",
+        "base_strict": [
+          true
+        ],
+        "sft_strict": [
+          false
+        ]
+      },
+      {
+        "key": 3753,
+        "prompt": "If a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is yes.\" or \"My answer is no.\" or \"My answer is maybe.\"",
+        "vincoli": [
+          "detectable_format:constrained_response"
+        ],
+        "base": "If a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is yes.” or “My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is yes.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is yes.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is yes.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is yes.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe.”ntil a + b + c = 30 and b = 10 and c = 5. Is a = 20? Answer ”My answer is maybe",
+        "sft": "\"my answer is yes\" if you have any more questions. if you have any more questions, feel free to ask. if you have any more questions, feel free to ask.",
+        "base_strict": [
+          true
+        ],
+        "sft_strict": [
+          false
+        ]
+      }
+    ]
+  }
+}

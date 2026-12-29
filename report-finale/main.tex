@@ -1,0 +1,31 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{cvpr}
+\input{preamble}
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[pagebackref,breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+
+\setlength{\textfloatsep}{8pt plus 1pt minus 1pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\parindent}{1em}
+
+\title{\vspace*{-0.8cm}Formatting Is All You Need\vspace*{-12pt}}
+\author{Luca Orlandi \qquad Giacomo Pace \qquad Davide Muscillo \qquad Tommaso Politano'\\
+Sapienza University of Rome\\
+{\tt\small orlandi.2356330@studenti.uniroma1.it \quad pace.1998715@studenti.uniroma1.it}\\
+{\tt\small dvd.muscillo@gmail.com \quad Politano.2147006@studenti.uniroma1.it}}
+
+\begin{document}
+\addtolength{\baselineskip}{-0.4pt}
+\maketitle
+\vspace*{-10pt}
+\input{sec/0_abstract}
+\input{sec/1_intro}
+\input{sec/2_approaches}
+\input{sec/3_results}
+\clearpage
+{\small
+\bibliographystyle{ieeenat_fullname}
+\bibliography{main}
+}
+\end{document}

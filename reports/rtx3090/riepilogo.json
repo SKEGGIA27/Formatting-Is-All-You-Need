@@ -1,0 +1,268 @@
+{
+  "ifeval": {
+    "prompt": 541,
+    "punteggi": {
+      "base": {
+        "strict": {
+          "prompt_level": 0.21626617375231053,
+          "instruction_level": 0.34292565947242204
+        },
+        "loose": {
+          "prompt_level": 0.23475046210720887,
+          "instruction_level": 0.36211031175059955
+        }
+      },
+      "smol-v3": {
+        "strict": {
+          "prompt_level": 0.1866913123844732,
+          "instruction_level": 0.29376498800959233
+        },
+        "loose": {
+          "prompt_level": 0.2033271719038817,
+          "instruction_level": 0.3213429256594724
+        }
+      },
+      "formati-v4": {
+        "strict": {
+          "prompt_level": 0.22920517560073936,
+          "instruction_level": 0.32973621103117506
+        },
+        "loose": {
+          "prompt_level": 0.2680221811460259,
+          "instruction_level": 0.381294964028777
+        }
+      }
+    },
+    "strict_prompt_level": {
+      "smol-v3-base": {
+        "differenza_pp": -2.957486136783734,
+        "ic95_pp": [
+          -7.20887245841035,
+          1.1090573012939002
+        ]
+      },
+      "formati-v4-base": {
+        "differenza_pp": 1.2939001848428835,
+        "ic95_pp": [
+          -3.142329020332717,
+          5.730129390018484
+        ]
+      },
+      "formati-v4-smol-v3": {
+        "differenza_pp": 4.251386321626617,
+        "ic95_pp": [
+          1.1090573012939002,
+          7.578558225508319
+        ]
+      }
+    }
+  },
+  "smol-v3": {
+    "sha256_test": "d7c3189dbf384e832363a03e16d4fb2ee902fcadd4a823e1887ebbbcd219a30c",
+    "risultati": {
+      "base": {
+        "passano": 25,
+        "tutti_vincoli": 113,
+        "totale": 1242,
+        "copie": 751,
+        "arresti": {
+          "limite_nuovi_token": 1028,
+          "<|bos|>": 214
+        },
+        "passano_per_famiglia": {
+          "smol": 25
+        },
+        "totale_per_famiglia": {
+          "smol": 1242
+        },
+        "ce": 2.1477839636482825
+      },
+      "sft": {
+        "passano": 787,
+        "tutti_vincoli": 791,
+        "totale": 1242,
+        "copie": 6,
+        "arresti": {
+          "<|assistant_end|>": 1237,
+          "limite_nuovi_token": 5
+        },
+        "passano_per_famiglia": {
+          "smol": 787
+        },
+        "totale_per_famiglia": {
+          "smol": 1242
+        },
+        "ce": 1.1329358421064954
+      },
+      "formati-v4": {
+        "passano": 819,
+        "tutti_vincoli": 825,
+        "totale": 1242,
+        "copie": 6,
+        "arresti": {
+          "<|assistant_end|>": 1230,
+          "limite_nuovi_token": 12
+        },
+        "passano_per_famiglia": {
+          "smol": 819
+        },
+        "totale_per_famiglia": {
+          "smol": 1242
+        },
+        "ce": 1.2018965784667972
+      }
+    },
+    "delta": {
+      "differenza_pp": 61.35265700483092,
+      "ic95_pp": [
+        58.615136876006446,
+        64.09017713365539
+      ]
+    },
+    "delta_v4_base": {
+      "differenza_pp": 63.92914653784219,
+      "ic95_pp": [
+        61.27214170692431,
+        66.66666666666666
+      ]
+    },
+    "delta_v4_v3": {
+      "differenza_pp": 2.576489533011272,
+      "ic95_pp": [
+        0.48309178743961345,
+        4.669887278582931
+      ]
+    }
+  },
+  "formati-v4": {
+    "sha256_test": "c3b1fb624e8c01caedf3e6f6a84d5a912c7dc031f608bcfc7f9b91a9e535c76a",
+    "risultati": {
+      "base": {
+        "passano": 10,
+        "tutti_vincoli": 47,
+        "totale": 392,
+        "copie": 235,
+        "arresti": {
+          "limite_nuovi_token": 332,
+          "<|bos|>": 60
+        },
+        "passano_per_famiglia": {
+          "parole": 1,
+          "senza_virgole": 4,
+          "replay": 3,
+          "frequenza": 2
+        },
+        "totale_per_famiglia": {
+          "replay": 196,
+          "senza_virgole": 28,
+          "parole": 28,
+          "maiuscolo": 28,
+          "placeholder": 28,
+          "citazione": 28,
+          "frequenza": 28,
+          "oggetto_json": 28
+        },
+        "ce": 2.247868510601534
+      },
+      "sft": {
+        "passano": 232,
+        "tutti_vincoli": 232,
+        "totale": 392,
+        "copie": 0,
+        "arresti": {
+          "<|assistant_end|>": 387,
+          "limite_nuovi_token": 5
+        },
+        "passano_per_famiglia": {
+          "replay": 139,
+          "senza_virgole": 4,
+          "placeholder": 18,
+          "citazione": 23,
+          "maiuscolo": 12,
+          "frequenza": 3,
+          "parole": 14,
+          "oggetto_json": 19
+        },
+        "totale_per_famiglia": {
+          "replay": 196,
+          "senza_virgole": 28,
+          "parole": 28,
+          "maiuscolo": 28,
+          "placeholder": 28,
+          "citazione": 28,
+          "frequenza": 28,
+          "oggetto_json": 28
+        },
+        "ce": 1.3009339222609917
+      },
+      "smol-v3": {
+        "passano": 156,
+        "tutti_vincoli": 157,
+        "totale": 392,
+        "copie": 1,
+        "arresti": {
+          "<|assistant_end|>": 384,
+          "limite_nuovi_token": 8
+        },
+        "passano_per_famiglia": {
+          "replay": 135,
+          "parole": 16,
+          "frequenza": 3,
+          "placeholder": 1,
+          "senza_virgole": 1
+        },
+        "totale_per_famiglia": {
+          "replay": 196,
+          "senza_virgole": 28,
+          "parole": 28,
+          "maiuscolo": 28,
+          "placeholder": 28,
+          "citazione": 28,
+          "frequenza": 28,
+          "oggetto_json": 28
+        },
+        "ce": 1.4643469772808348
+      }
+    },
+    "delta": {
+      "differenza_pp": 56.63265306122449,
+      "ic95_pp": [
+        51.52423469387755,
+        61.734693877551024
+      ]
+    },
+    "delta_v3": {
+      "differenza_pp": 19.387755102040817,
+      "ic95_pp": [
+        14.285714285714288,
+        24.489795918367346
+      ]
+    }
+  },
+  "ritenzione": {
+    "base": {
+      "hellaswag": 0.39225253933479387,
+      "piqa": 0.6795429815016322,
+      "arc_easy": 0.5837542087542088,
+      "arc_challenge": 0.2764505119453925
+    },
+    "smol-v3": {
+      "hellaswag": 0.39384584744074885,
+      "piqa": 0.6784548422198041,
+      "arc_easy": 0.5585016835016835,
+      "arc_challenge": 0.3097269624573379
+    },
+    "formati-v4": {
+      "hellaswag": 0.3968333001394145,
+      "piqa": 0.6708378672470077,
+      "arc_easy": 0.5315656565656566,
+      "arc_challenge": 0.30204778156996587
+    }
+  },
+  "secondi_ultima_esecuzione": 12028.664018023002,
+  "checkpoint": {
+    "base": "condivisi/final_l3_mix.pt",
+    "smol-v3": "smol-v3/esecuzioni/finale/finale.pt",
+    "formati-v4": "formati-v4/esecuzioni/finale/finale.pt"
+  }
+}

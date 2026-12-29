@@ -1,0 +1,4 @@
+-e .
+tokenizers==0.22.1
+pyarrow==22.0.0
+matplotlib==3.10.0

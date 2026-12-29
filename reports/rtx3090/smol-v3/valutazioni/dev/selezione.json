@@ -1,0 +1,62 @@
+{
+  "scelto": "epoca-2",
+  "checkpoint": "esecuzioni/finale/finale.pt",
+  "sha256": "79c1bb979fcadd4dd7161fdecbeadbffb382c3568857df4ca521b9ccd23b7492",
+  "passo": 1026,
+  "risultati": {
+    "base": {
+      "passano": 24,
+      "tutti_vincoli": 119,
+      "totale": 1242,
+      "copie": 788,
+      "arresti": {
+        "<|bos|>": 225,
+        "limite_nuovi_token": 1017
+      },
+      "passano_per_famiglia": {
+        "smol": 24
+      },
+      "totale_per_famiglia": {
+        "smol": 1242
+      },
+      "ce": 2.1597746313735096
+    },
+    "epoca-1": {
+      "passano": 777,
+      "tutti_vincoli": 780,
+      "totale": 1242,
+      "copie": 4,
+      "arresti": {
+        "<|assistant_end|>": 1220,
+        "limite_nuovi_token": 21,
+        "<|bos|>": 1
+      },
+      "passano_per_famiglia": {
+        "smol": 777
+      },
+      "totale_per_famiglia": {
+        "smol": 1242
+      },
+      "ce": 1.2584423953857684
+    },
+    "epoca-2": {
+      "passano": 804,
+      "tutti_vincoli": 809,
+      "totale": 1242,
+      "copie": 4,
+      "arresti": {
+        "<|assistant_end|>": 1234,
+        "limite_nuovi_token": 8
+      },
+      "passano_per_famiglia": {
+        "smol": 804
+      },
+      "totale_per_famiglia": {
+        "smol": 1242
+      },
+      "ce": 1.204831428051975
+    }
+  },
+  "sha256_dev": "26caea3b05dccdd06eb8e3842f9de4eef6912389546b5f16b5f16d29cfa1882e",
+  "secondi_selezione": 2074.3165506969963
+}

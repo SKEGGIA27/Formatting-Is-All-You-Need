@@ -1,0 +1,105 @@
+{
+  "sha256_test": "c3b1fb624e8c01caedf3e6f6a84d5a912c7dc031f608bcfc7f9b91a9e535c76a",
+  "risultati": {
+    "base": {
+      "passano": 10,
+      "tutti_vincoli": 47,
+      "totale": 392,
+      "copie": 235,
+      "arresti": {
+        "limite_nuovi_token": 332,
+        "<|bos|>": 60
+      },
+      "passano_per_famiglia": {
+        "parole": 1,
+        "senza_virgole": 4,
+        "replay": 3,
+        "frequenza": 2
+      },
+      "totale_per_famiglia": {
+        "replay": 196,
+        "senza_virgole": 28,
+        "parole": 28,
+        "maiuscolo": 28,
+        "placeholder": 28,
+        "citazione": 28,
+        "frequenza": 28,
+        "oggetto_json": 28
+      },
+      "ce": 2.247868510601534
+    },
+    "sft": {
+      "passano": 232,
+      "tutti_vincoli": 232,
+      "totale": 392,
+      "copie": 0,
+      "arresti": {
+        "<|assistant_end|>": 387,
+        "limite_nuovi_token": 5
+      },
+      "passano_per_famiglia": {
+        "replay": 139,
+        "senza_virgole": 4,
+        "placeholder": 18,
+        "citazione": 23,
+        "maiuscolo": 12,
+        "frequenza": 3,
+        "parole": 14,
+        "oggetto_json": 19
+      },
+      "totale_per_famiglia": {
+        "replay": 196,
+        "senza_virgole": 28,
+        "parole": 28,
+        "maiuscolo": 28,
+        "placeholder": 28,
+        "citazione": 28,
+        "frequenza": 28,
+        "oggetto_json": 28
+      },
+      "ce": 1.3009339222609917
+    },
+    "smol-v3": {
+      "passano": 156,
+      "tutti_vincoli": 157,
+      "totale": 392,
+      "copie": 1,
+      "arresti": {
+        "<|assistant_end|>": 384,
+        "limite_nuovi_token": 8
+      },
+      "passano_per_famiglia": {
+        "replay": 135,
+        "parole": 16,
+        "frequenza": 3,
+        "placeholder": 1,
+        "senza_virgole": 1
+      },
+      "totale_per_famiglia": {
+        "replay": 196,
+        "senza_virgole": 28,
+        "parole": 28,
+        "maiuscolo": 28,
+        "placeholder": 28,
+        "citazione": 28,
+        "frequenza": 28,
+        "oggetto_json": 28
+      },
+      "ce": 1.4643469772808348
+    }
+  },
+  "delta": {
+    "differenza_pp": 56.63265306122449,
+    "ic95_pp": [
+      51.52423469387755,
+      61.734693877551024
+    ]
+  },
+  "delta_v3": {
+    "differenza_pp": 19.387755102040817,
+    "ic95_pp": [
+      14.285714285714288,
+      24.489795918367346
+    ]
+  }
+}

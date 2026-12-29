@@ -1,0 +1,100 @@
+{
+  "scelto": "epoca-2",
+  "checkpoint": "esecuzioni/finale/finale.pt",
+  "sha256": "7892eb54af786ea76279a4c5b35907a1fa5ef69b5f3ed03e726b7b443a0dc9f2",
+  "passo": 526,
+  "risultati": {
+    "smol-v3": {
+      "passano": 161,
+      "tutti_vincoli": 163,
+      "totale": 392,
+      "copie": 2,
+      "arresti": {
+        "<|assistant_end|>": 387,
+        "limite_nuovi_token": 5
+      },
+      "passano_per_famiglia": {
+        "replay": 135,
+        "senza_virgole": 2,
+        "frequenza": 9,
+        "parole": 13,
+        "placeholder": 2
+      },
+      "totale_per_famiglia": {
+        "frequenza": 28,
+        "replay": 196,
+        "senza_virgole": 28,
+        "citazione": 28,
+        "oggetto_json": 28,
+        "maiuscolo": 28,
+        "placeholder": 28,
+        "parole": 28
+      },
+      "ce": 1.4766273548358533
+    },
+    "epoca-1": {
+      "passano": 204,
+      "tutti_vincoli": 206,
+      "totale": 392,
+      "copie": 1,
+      "arresti": {
+        "<|assistant_end|>": 381,
+        "limite_nuovi_token": 11
+      },
+      "passano_per_famiglia": {
+        "replay": 131,
+        "senza_virgole": 3,
+        "citazione": 21,
+        "oggetto_json": 17,
+        "frequenza": 4,
+        "parole": 8,
+        "placeholder": 12,
+        "maiuscolo": 8
+      },
+      "totale_per_famiglia": {
+        "frequenza": 28,
+        "replay": 196,
+        "senza_virgole": 28,
+        "citazione": 28,
+        "oggetto_json": 28,
+        "maiuscolo": 28,
+        "placeholder": 28,
+        "parole": 28
+      },
+      "ce": 1.291531307418148
+    },
+    "epoca-2": {
+      "passano": 239,
+      "tutti_vincoli": 241,
+      "totale": 392,
+      "copie": 2,
+      "arresti": {
+        "<|assistant_end|>": 386,
+        "limite_nuovi_token": 6
+      },
+      "passano_per_famiglia": {
+        "frequenza": 8,
+        "replay": 139,
+        "senza_virgole": 7,
+        "oggetto_json": 22,
+        "placeholder": 20,
+        "maiuscolo": 13,
+        "parole": 9,
+        "citazione": 21
+      },
+      "totale_per_famiglia": {
+        "frequenza": 28,
+        "replay": 196,
+        "senza_virgole": 28,
+        "citazione": 28,
+        "oggetto_json": 28,
+        "maiuscolo": 28,
+        "placeholder": 28,
+        "parole": 28
+      },
+      "ce": 1.3215081637537909
+    }
+  },
+  "sha256_dev": "8239a21f827bee27f5a07297af3cfde12054c0f1f84da1bd732c7c5ef73066a0",
+  "secondi_selezione": 452.68046829200466
+}

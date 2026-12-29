@@ -1,0 +1,36 @@
+.DS_Store
+*.swp
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+/.venv/
+/.venv-3090/
+.env
+.env.*
+!.env.example
+
+# Dati sorgente, esecuzioni e pesi scaricati
+/analisi/
+/data/sorgenti/
+
+# Materiale locale del gruppo
+/AGENTS.md
+/docs/
+/fds_project_report_template/
+/presentazione.pptx
+/output/MiniPLE-Track-E-LaTeX.zip
+/reports/storico/
+/models/*.pt
+
+# File temporanei LaTeX
+/report-finale/main.aux
+/report-finale/main.bbl
+/report-finale/main.blg
+/report-finale/main.brf
+/report-finale/main.fdb_latexmk
+/report-finale/main.fls
+/report-finale/main.log
+/report-finale/main.out
+/report-finale/main.synctex.gz

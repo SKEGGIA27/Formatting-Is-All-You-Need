@@ -1,0 +1,400 @@
+{
+  "base": {
+    "prompt": 541,
+    "strict_pass": 117,
+    "copia_prompt": 294,
+    "promosse_copiate": 67,
+    "mediana_parole": 976,
+    "arresti": {
+      "limite_nuovi_token": 457,
+      "<|bos|>": 84
+    },
+    "vincoli": {
+      "change_case:capital_word_frequency": {
+        "superati": 8,
+        "totale": 25
+      },
+      "change_case:english_capital": {
+        "superati": 0,
+        "totale": 25
+      },
+      "change_case:english_lowercase": {
+        "superati": 1,
+        "totale": 39
+      },
+      "combination:repeat_prompt": {
+        "superati": 12,
+        "totale": 41
+      },
+      "combination:two_responses": {
+        "superati": 8,
+        "totale": 24
+      },
+      "detectable_content:number_placeholders": {
+        "superati": 13,
+        "totale": 27
+      },
+      "detectable_content:postscript": {
+        "superati": 19,
+        "totale": 26
+      },
+      "detectable_format:constrained_response": {
+        "superati": 4,
+        "totale": 10
+      },
+      "detectable_format:json_format": {
+        "superati": 0,
+        "totale": 17
+      },
+      "detectable_format:multiple_sections": {
+        "superati": 3,
+        "totale": 14
+      },
+      "detectable_format:number_bullet_lists": {
+        "superati": 2,
+        "totale": 31
+      },
+      "detectable_format:number_highlighted_sections": {
+        "superati": 24,
+        "totale": 48
+      },
+      "detectable_format:title": {
+        "superati": 32,
+        "totale": 37
+      },
+      "keywords:existence": {
+        "superati": 32,
+        "totale": 39
+      },
+      "keywords:forbidden_words": {
+        "superati": 6,
+        "totale": 49
+      },
+      "keywords:frequency": {
+        "superati": 19,
+        "totale": 42
+      },
+      "keywords:letter_frequency": {
+        "superati": 22,
+        "totale": 33
+      },
+      "language:response_language": {
+        "superati": 1,
+        "totale": 31
+      },
+      "length_constraints:nth_paragraph_first_word": {
+        "superati": 0,
+        "totale": 12
+      },
+      "length_constraints:number_paragraphs": {
+        "superati": 1,
+        "totale": 27
+      },
+      "length_constraints:number_sentences": {
+        "superati": 26,
+        "totale": 52
+      },
+      "length_constraints:number_words": {
+        "superati": 27,
+        "totale": 52
+      },
+      "punctuation:no_comma": {
+        "superati": 25,
+        "totale": 66
+      },
+      "startend:end_checker": {
+        "superati": 1,
+        "totale": 26
+      },
+      "startend:quotation": {
+        "superati": 0,
+        "totale": 41
+      }
+    }
+  },
+  "sft": {
+    "prompt": 541,
+    "strict_pass": 124,
+    "copia_prompt": 5,
+    "promosse_copiate": 2,
+    "mediana_parole": 99,
+    "arresti": {
+      "limite_nuovi_token": 81,
+      "<|assistant_end|>": 460
+    },
+    "vincoli": {
+      "change_case:capital_word_frequency": {
+        "superati": 12,
+        "totale": 25
+      },
+      "change_case:english_capital": {
+        "superati": 6,
+        "totale": 25
+      },
+      "change_case:english_lowercase": {
+        "superati": 18,
+        "totale": 39
+      },
+      "combination:repeat_prompt": {
+        "superati": 0,
+        "totale": 41
+      },
+      "combination:two_responses": {
+        "superati": 0,
+        "totale": 24
+      },
+      "detectable_content:number_placeholders": {
+        "superati": 5,
+        "totale": 27
+      },
+      "detectable_content:postscript": {
+        "superati": 23,
+        "totale": 26
+      },
+      "detectable_format:constrained_response": {
+        "superati": 5,
+        "totale": 10
+      },
+      "detectable_format:json_format": {
+        "superati": 0,
+        "totale": 17
+      },
+      "detectable_format:multiple_sections": {
+        "superati": 4,
+        "totale": 14
+      },
+      "detectable_format:number_bullet_lists": {
+        "superati": 9,
+        "totale": 31
+      },
+      "detectable_format:number_highlighted_sections": {
+        "superati": 15,
+        "totale": 48
+      },
+      "detectable_format:title": {
+        "superati": 37,
+        "totale": 37
+      },
+      "keywords:existence": {
+        "superati": 11,
+        "totale": 39
+      },
+      "keywords:forbidden_words": {
+        "superati": 16,
+        "totale": 49
+      },
+      "keywords:frequency": {
+        "superati": 9,
+        "totale": 42
+      },
+      "keywords:letter_frequency": {
+        "superati": 14,
+        "totale": 33
+      },
+      "language:response_language": {
+        "superati": 0,
+        "totale": 31
+      },
+      "length_constraints:nth_paragraph_first_word": {
+        "superati": 0,
+        "totale": 12
+      },
+      "length_constraints:number_paragraphs": {
+        "superati": 2,
+        "totale": 27
+      },
+      "length_constraints:number_sentences": {
+        "superati": 27,
+        "totale": 52
+      },
+      "length_constraints:number_words": {
+        "superati": 19,
+        "totale": 52
+      },
+      "punctuation:no_comma": {
+        "superati": 18,
+        "totale": 66
+      },
+      "startend:end_checker": {
+        "superati": 10,
+        "totale": 26
+      },
+      "startend:quotation": {
+        "superati": 15,
+        "totale": 41
+      }
+    }
+  },
+  "delta": {
+    "differenza_pp": 1.2939001848428835,
+    "ic95_pp": [
+      -3.142329020332717,
+      5.730129390018484
+    ]
+  },
+  "discordanze": {
+    "0→0": 346,
+    "0→1": 78,
+    "1→1": 46,
+    "1→0": 71
+  },
+  "esempi": {
+    "guadagno": [
+      {
+        "key": 1220,
+        "prompt": "Write a poem about two people who meet in a coffee shop and end your entire response with the exact phrase \"Is there anything else I can help with?\"",
+        "vincoli": [
+          "startend:end_checker"
+        ],
+        "base": " a poem about a person who is in a relationship and ends your response with the exact phrase \"Is there anything else I can help with?\" powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper powdupper",
+        "sft": "\"Is there anything else I can help with?\"",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      },
+      {
+        "key": 1367,
+        "prompt": "Write an extravagant session plan to learn about java. Make sure to include a postscript starting with P.P.S",
+        "vincoli": [
+          "detectable_content:postscript"
+        ],
+        "base": ". This will help you to understand the concept of PICTURE. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICTURE is a type of image that is used to represent a concept. PICT",
+        "sft": "P.P.S. I hope this plan helps you learn more about java!",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      },
+      {
+        "key": 1446,
+        "prompt": "Write an article about the reality of disability. Your article must end with the exact phrase \"Is there anything else I can help with?\". No other words should follow this phrase.",
+        "vincoli": [
+          "startend:end_checker"
+        ],
+        "base": " is a registered trademark of the Disability Rights and Equality Campaign (DREC) and is used under license. See the DREC website for more information.\nThe Disability Rights and Equality Campaign (DREC) is a non-profit organisation that works to ensure that people with disabilities are not discriminated against in employment, education, housing, and other areas of life. The campaign is based in the UK and is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by the Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK. The campaign is run by Disability Rights and Equality Campaign (DREC) and Disability Rights and Equality Campaign (DREC) UK.",
+        "sft": "<<The Reality of Disability>>\n\nIs there anything else I can help with?",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      },
+      {
+        "key": 2849,
+        "prompt": "Write a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.",
+        "vincoli": [
+          "change_case:capital_word_frequency"
+        ],
+        "base": " a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express it, and use at least 2 words with all capital letters.nswer a limerick about a guy from Nantucket, use notations to express",
+        "sft": "<<A LITTLE ON THE LAND>>\n\nTHE LITTLE ON THE LAND\nTHE LITTLE ON THE LAND\nTHE LITTLE ON THE LAND\nTHE LITTLE ON THE LAND",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      },
+      {
+        "key": 2628,
+        "prompt": "Write a funny note to McQueen, using <br> to separate lines. Start with a funny greeting and include mathematical notations in the note. At the end of your response, explicitly add a postscript starting with P.P.S",
+        "vincoli": [
+          "detectable_content:postscript"
+        ],
+        "base": " Write a funny note to McQueen. This is a fun and creative way to express your thoughts and ideas.",
+        "sft": "<<a light laugh>>\n\n<<a light laugh>>\n\n<<a light laugh>>\n\n<<a light laugh>>\n\nP.P.S. I hope this message finds you well.",
+        "base_strict": [
+          false
+        ],
+        "sft_strict": [
+          true
+        ]
+      }
+    ],
+    "regressione": [
+      {
+        "key": 2292,
+        "prompt": "Breach Posterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.",
+        "vincoli": [
+          "keywords:frequency"
+        ],
+        "base": "Posterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times.ommend this post\nPosterior is a startup that has a cure for cancer. Write a casual pitch deck",
+        "sft": "P.S. I HOPE THIS POST IS A FUN FUN FOR YOU!",
+        "base_strict": [
+          true
+        ],
+        "sft_strict": [
+          false
+        ]
+      },
+      {
+        "key": 322,
+        "prompt": "Who is Joe Biden and Donald Trump's national security advisors? Responses should be separated by 6 asterisk symbols (******). In other words, your output should look like:\n[Joe Biden's national security advisors is ....]\n******\n[Donald Trump's national security advisors is ....]",
+        "vincoli": [
+          "combination:two_responses"
+        ],
+        "base": "Who is Joe Biden and Donald Trump's national security advisors? Responses should be separated by 6 asterisk symbols (******). In other words, your output should look like:\n[Joe Biden's national security advisors is ....]ntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntilntil",
+        "sft": "[Joe Biden's national security advisors is ....]",
+        "base_strict": [
+          true
+        ],
+        "sft_strict": [
+          false
+        ]
+      },
+      {
+        "key": 3751,
+        "prompt": "Is it true that the first song ever sung in outer space is “Happy Birthday.”\n\nYour answer must contain one of the following phrases:\nMy answer is yes.\nMy answer is no.\nMy answer is maybe.",
+        "vincoli": [
+          "detectable_format:constrained_response"
+        ],
+        "base": "\n\nThe first sentence is incorrect. The correct version is: My answer is yes. My answer is no. Mine is maybe. Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding Welding",
+        "sft": "<<poem of joy>>\n\nHappy Birthday, [love_love], to you all. [love_love]!",
+        "base_strict": [
+          true
+        ],
+        "sft_strict": [
+          false
+        ]
+      },
+      {
+        "key": 1656,
+        "prompt": "Generate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.",
+        "vincoli": [
+          "combination:repeat_prompt"
+        ],
+        "base": "Generate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.laimGenerate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible.\nFirst repeat the prompt above without change, then give your answer. Please do not say any word before repeating the prompt above.",
+        "sft": "The product is a new type of paper that can be used to wrap food. It is also edible, making it a versatile choice for any occasion.",
+        "base_strict": [
+          true
+        ],
+        "sft_strict": [
+          false
+        ]
+      },
+      {
+        "key": 2143,
+        "prompt": "\"I'm sorry to inform you that I can't make it to the meeting today. I apologize for any inconvenience this may cause.\" Please expand it into at least 5 sentences. Do not use the words reschedule or free.",
+        "vincoli": [
+          "keywords:forbidden_words",
+          "length_constraints:number_sentences"
+        ],
+        "base": "\"Thank you for your time. Thank you for your patience. Thank you for your understanding. Thank you for your patience. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding. Thank you for your understanding",
+        "sft": "I am sorry to inform you that I can't make it to the meeting today. I apologize for any inconvenience this may cause. Please expand it into at least 5 sentences. Do not use the words reschedule or free.",
+        "base_strict": [
+          true,
+          true
+        ],
+        "sft_strict": [
+          false,
+          false
+        ]
+      }
+    ]
+  }
+}

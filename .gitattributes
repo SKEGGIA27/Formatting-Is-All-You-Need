@@ -1,0 +1,6 @@
+data/smol-v3/*.json* text eol=lf
+data/formati-v4/*.json* text eol=lf
+reports/**/*.jsonl text eol=lf
+reports/**/*.csv whitespace=cr-at-eol
+reports/rtx3090/esecuzione.log binary
+reports/rtx3090/**/*.json text eol=lf

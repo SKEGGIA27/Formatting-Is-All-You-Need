@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "track": "E",
+  "run_name": "MiniPLE Base → Smol v3 → Formati v4 / RTX 3090",
+  "hypothesis": "Due stadi di SFT migliorano il rispetto di istruzioni verificabili rispetto al Base. Metrica primaria IFEval strict per prompt.",
+  "code_revision_or_patch": "c50e728fbf2d9db7f39076db0d26b9690ed85dab",
+  "command": "bash avvia_3090.sh",
+  "seed": 1337,
+  "starting_condition": "MiniPLE Base 50B v1.1.0, poi Smol v3 al passo 1026",
+  "base_checkpoint_sha256": "957249a427b31e4237063cdc70d789551da6971c3da106a27a8c623d043a7898",
+  "inherited_training_tokens": 49999872000,
+  "parameters": {
+    "unique_total_during_training": 146496016,
+    "trainable": 146496016,
+    "active_per_token": null,
+    "auxiliary": 0,
+    "deployed": 146496016
+  },
+  "data": {
+    "manifest": [
+      "data/smol-v3/dati.json",
+      "data/formati-v4/dati.json"
+    ],
+    "tokenizer_sha256": "78025606dd6a505cd74f4b187866bf5540ee83239131aa2f1ddefdfd2e104272",
+    "validation_sha256": {
+      "smol-v3": "26caea3b05dccdd06eb8e3842f9de4eef6912389546b5f16b5f16d29cfa1882e",
+      "formati-v4": "8239a21f827bee27f5a07297af3cfde12054c0f1f84da1bd732c7c5ef73066a0"
+    },
+    "sources_and_revisions": [
+      "HuggingFaceTB/smoltalk · smol-constraints @ 2c849df362d03e68c3a78d3208e43fd1144b7f07",
+      "spindro/miniple-challenge @ 9d61d150b88e394cb5d67ce49965136ca7e7f387",
+      "google-research/google-research @ e6890f85757dd84e27ca6df2dd30651dafad28e0"
+    ],
+    "mixture_by_token_count": {
+      "smol-v3": 2760484,
+      "formati-v4": {
+        "replay": 711150,
+        "frequenza": 90386,
+        "maiuscolo": 155024,
+        "parole": 87650,
+        "oggetto_json": 95908,
+        "placeholder": 97544,
+        "citazione": 83038,
+        "senza_virgole": 86230
+      }
+    },
+    "nonpadding_token_exposures": 4167414,
+    "replayed_tokens": 711150,
+    "auxiliary_prediction_events": 0,
+    "sft_unmasked_response_tokens": 2818524
+  },
+  "training": {
+    "effective_batch_tokens": null,
+    "context_length": 2048,
+    "optimizer_and_schedule": "AdamW nuovo per stadio, 2 epoche, warmup 5%, coseno, LR massimo 6e-5 e 3e-5",
+    "precision": "BF16 (autocast)",
+    "eval_grid_tokens": null,
+    "all_attempts_gpu_hours": null,
+    "batch_examples": 16,
+    "microbatch_examples": 4,
+    "sft_max_length": 1024,
+    "final_training_gpu_hours": 0.6226961993033263
+  },
+  "evaluation": {
+    "final_ce": 1.3215081637537909,
+    "target_ce": null,
+    "target_reached": null,
+    "preceding_evaluation": null,
+    "qualifying_evaluation": null,
+    "actual_evaluation_token_positions": {
+      "smol-v3": [
+        228434,
+        455676,
+        683263,
+        907359,
+        1135793,
+        1363035,
+        1590622,
+        1814718
+      ],
+      "formati-v4": [
+        123878,
+        249184,
+        377579,
+        501903,
+        625781,
+        751087,
+        879482,
+        1003806
+      ]
+    },
+    "checkpoint_sha256": "7892eb54af786ea76279a4c5b35907a1fa5ef69b5f3ed03e726b7b443a0dc9f2",
+    "benchmark_outputs": [
+      "valutazioni/ritenzione/base.json",
+      "valutazioni/ritenzione/smol-v3.json",
+      "valutazioni/ritenzione/formati-v4.json"
+    ],
+    "task_specific_outputs": [
+      "valutazioni/ifeval-01/riepilogo.json",
+      "smol-v3/valutazioni/test/confronto.json",
+      "formati-v4/valutazioni/test/confronto.json"
+    ],
+    "test_set_status": "Checkpoint selezionati sui set di validazione completi. Valutazione finale su tutti i casi. IFEval era già stato esaminato.",
+    "ce_definition": "CE dev v4 su risposte, nat/token",
+    "strict_prompt": {
+      "differenza_pp": 1.2939001848428835,
+      "ic95_pp": [
+        -3.142329020332717,
+        5.730129390018484
+      ]
+    }
+  },
+  "timing": {
+    "definition": "Timer della pipeline Python, inclusi pilot e valutazioni, esclusi installazione, verifiche successive e trasferimenti.",
+    "process_to_target_seconds": null,
+    "training_start_to_target_seconds": null,
+    "compile_cache_policy": "Generazione con compile_decode=False. Cache di sistema non misurata.",
+    "segments_and_interruptions": [
+      "Esecuzione completa dal Base, v3 e v4 senza ripresa."
+    ],
+    "preprocessing_seconds": null,
+    "peak_allocated_gib": 2.816514015197754,
+    "peak_reserved_gib": null,
+    "pipeline_seconds": 12028.664018023002
+  },
+  "environment": {
+    "gpu_model_and_uuid": "NVIDIA GeForce RTX 3090, GPU-a6937cde-31f1-c4ec-0c1b-c86609d86aec",
+    "gpu_power_clock_policy": null,
+    "driver_cuda_pytorch": "620.70.10 / cu128 / 2.8.0+cu128",
+    "package_versions_file": "dipendenze.txt",
+    "cpu_ram_storage": "Linux x86_64, disco 100 GB. CPU e RAM non registrate.",
+    "compile_and_thread_settings": null
+  },
+  "correctness_checks": [
+    "Maschera e shift, confronto CE diretta, pilot e ricaricamento per stadio",
+    "SHA-256 dati, tokenizer, pesi e codice",
+    "Ricalcolo da 1.623 risposte IFEval, 4.902 risposte di validazione e 4.902 risposte ai test locali",
+    "Quattro prove zero-shot senza troncamenti per ciascun modello"
+  ],
+  "limitations": [
+    "Un solo seed sulla RTX 3090. IC95 del confronto primario con il Base include zero.",
+    "Conteggio token dei due training completati, incluse entrambe le epoche. Replay indica la porzione v3 ripresa in v4. Pilot e tentativo interrotto separati nel registro.",
+    "Campi null se non misurati o non pertinenti alla Traccia E. Nessun obiettivo CE di pretraining. Batch variabile in token. Totale storico delle ore non ricostruibile.",
+    "Percorsi dei manifest relativi al repository. Risultati e dipendenze relativi a reports/rtx3090."
+  ]
+}

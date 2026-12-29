@@ -1,0 +1,6 @@
+\section{Introduction}
+Pretrained language models acquire broad linguistic capabilities through next-token prediction. However, generating fluent and informative text does not necessarily imply the ability to follow user instructions. In real-world applications, users often impose specific requirements on the content, structure, and length of a response. Supervised fine-tuning provides a way to teach language models to satisfy these requirements~\cite{wei2022flan}.
+
+We chose Track E because we believe that a fundamental goal of artificial intelligence is to assist humans in performing tasks. From this perspective, the ability to understand and follow user instructions is essential to the practical usefulness of a language model.
+
+We hypothesised that two stages of supervised fine-tuning would improve MiniPLE's strict prompt accuracy on IFEval~\cite{zhou2023ifeval} over the original checkpoint. We used local tests to identify which skills changed and four zero-shot benchmarks to assess the retention of general capabilities.

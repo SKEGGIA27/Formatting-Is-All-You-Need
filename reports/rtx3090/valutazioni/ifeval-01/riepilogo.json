@@ -1,0 +1,58 @@
+{
+  "prompt": 541,
+  "punteggi": {
+    "base": {
+      "strict": {
+        "prompt_level": 0.21626617375231053,
+        "instruction_level": 0.34292565947242204
+      },
+      "loose": {
+        "prompt_level": 0.23475046210720887,
+        "instruction_level": 0.36211031175059955
+      }
+    },
+    "smol-v3": {
+      "strict": {
+        "prompt_level": 0.1866913123844732,
+        "instruction_level": 0.29376498800959233
+      },
+      "loose": {
+        "prompt_level": 0.2033271719038817,
+        "instruction_level": 0.3213429256594724
+      }
+    },
+    "formati-v4": {
+      "strict": {
+        "prompt_level": 0.22920517560073936,
+        "instruction_level": 0.32973621103117506
+      },
+      "loose": {
+        "prompt_level": 0.2680221811460259,
+        "instruction_level": 0.381294964028777
+      }
+    }
+  },
+  "strict_prompt_level": {
+    "smol-v3-base": {
+      "differenza_pp": -2.957486136783734,
+      "ic95_pp": [
+        -7.20887245841035,
+        1.1090573012939002
+      ]
+    },
+    "formati-v4-base": {
+      "differenza_pp": 1.2939001848428835,
+      "ic95_pp": [
+        -3.142329020332717,
+        5.730129390018484
+      ]
+    },
+    "formati-v4-smol-v3": {
+      "differenza_pp": 4.251386321626617,
+      "ic95_pp": [
+        1.1090573012939002,
+        7.578558225508319
+      ]
+    }
+  }
+}

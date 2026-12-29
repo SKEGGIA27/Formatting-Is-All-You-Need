@@ -1,0 +1,86 @@
+{
+  "seed": 1337,
+  "revisione": "2c849df362d03e68c3a78d3208e43fd1144b7f07",
+  "sha256_smol": "3369eaff911d3511ee21561a3b8607e1acfd773a6ade80f4759490ffdcce7ba4",
+  "sha256_ifeval": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+  "sha256_tokenizer": "78025606dd6a505cd74f4b187866bf5540ee83239131aa2f1ddefdfd2e104272",
+  "sha256": {
+    "train.jsonl": "c2b05d9c75a539a6d397e097f9a181b5c9d6f476c5e1df44e3b042101844db76",
+    "dev.jsonl": "26caea3b05dccdd06eb8e3842f9de4eef6912389546b5f16b5f16d29cfa1882e",
+    "test.jsonl": "d7c3189dbf384e832363a03e16d4fb2ee902fcadd4a823e1887ebbbcd219a30c"
+  },
+  "split": {
+    "train": {
+      "esempi": 8200,
+      "vincoli": {
+        "lista": 4163,
+        "placeholder": 2092,
+        "frasi": 3741,
+        "postilla": 1410,
+        "parole_obbligatorie": 2608,
+        "frequenza": 2011,
+        "evidenzia": 541,
+        "minuscolo": 1031,
+        "titolo": 1263,
+        "sezioni": 368,
+        "fine": 421,
+        "parole": 953,
+        "paragrafi": 659,
+        "parole_vietate": 20
+      },
+      "token_supervisionati": 907359,
+      "multipli": 6290
+    },
+    "dev": {
+      "esempi": 1242,
+      "vincoli": {
+        "lista": 764,
+        "parole": 109,
+        "frasi": 443,
+        "parole_obbligatorie": 305,
+        "frequenza": 256,
+        "placeholder": 285,
+        "minuscolo": 118,
+        "postilla": 155,
+        "paragrafi": 87,
+        "evidenzia": 86,
+        "fine": 43,
+        "titolo": 162,
+        "sezioni": 46,
+        "parole_vietate": 1
+      },
+      "token_supervisionati": 134757,
+      "multipli": 796
+    },
+    "test": {
+      "esempi": 1242,
+      "vincoli": {
+        "lista": 705,
+        "placeholder": 223,
+        "paragrafi": 111,
+        "minuscolo": 143,
+        "frequenza": 240,
+        "frasi": 476,
+        "parole": 148,
+        "titolo": 161,
+        "parole_obbligatorie": 303,
+        "evidenzia": 72,
+        "sezioni": 47,
+        "postilla": 178,
+        "fine": 71,
+        "parole_vietate": 1,
+        "maiuscolo": 1
+      },
+      "token_supervisionati": 128137,
+      "multipli": 848
+    }
+  },
+  "scarti": {
+    "vincoli": 17022,
+    "lunghezza_o_copia": 3554,
+    "duplicati_o_delimitatori": 457,
+    "budget_token": 1,
+    "sovrapposizione_ifeval": 974,
+    "budget_train": 1732
+  }
+}

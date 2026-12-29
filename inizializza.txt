@@ -1,2 +1,0 @@
-file creato per inizializzare la repo e creare la release
--Luca

@@ -1,0 +1,56 @@
+\section{Results}
+\subsection{Final model and checkpoint selection}
+We retained MiniPLE Base 50B's tokenizer and fine-tuned all 146.5 million parameters~\cite{miniple}. This 18-layer causal Transformer has a hidden size of 640 and a 2,048-token context. The 50B label refers to pretraining tokens.
+
+We reset AdamW~\cite{adamw} for each two-epoch stage (BF16, effective batch size 16, seed 1337). We used a 5\% warm-up followed by cosine decay, with peak learning rates of $6\times10^{-5}$ for v3 and $3\times10^{-5}$ for v4. Across both stages, we trained on 2.82 million response tokens using a single RTX 3090.
+
+We ranked checkpoints by validation passes, breaking ties by lower cross-entropy. Responses had to meet all constraints, contain at least 16 words and pass our copying check. We selected epoch two for both stages before testing. Smol v3 passed 804 of 1,242 prompts. Formats v4 passed 239 of 392 at step 526, up from 204 after one epoch, despite higher cross-entropy (1.322 versus 1.292 nats per token).
+
+\begin{table}[t]
+\centering
+\caption{Test scores (\%) on the RTX 3090. The first three rows report prompt pass rates. The last four report zero-shot accuracy, length-normalised for the two marked tasks.}
+\label{tab:scores}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Test & $n$ & Base & Smol v3 & Formats v4 \\
+\midrule
+Smol & 1,242 & 2.01 & 63.37 & \textbf{65.94}\\
+Formats & 392 & 2.55 & 39.80 & \textbf{59.18}\\
+IFEval strict & 541 & 21.63 & 18.67 & \textbf{22.92}\\
+\midrule
+HellaSwag$^*$ & 10,042 & 39.23 & 39.38 & \textbf{39.68}\\
+PIQA & 1,838 & \textbf{67.95} & 67.85 & 67.08\\
+ARC-Easy & 2,376 & \textbf{58.38} & 55.85 & 53.16\\
+ARC-Challenge$^*$ & 1,172 & 27.65 & \textbf{30.97} & 30.20\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Where did the second stage help?}
+We used the same decoding strategy for all three models. On the Formats test (Table~\ref{tab:scores}), v4 passed 232 of 392 prompts, up from 156 for v3. The gain was 19.39 percentage points.
+
+The seven formats targeted during training accounted for 72 of the 76 additional passes. On these 196 prompts, successes rose from 21 to 93 (Figure~\ref{fig:formats}). On the remaining 196, shared with the Smol test, they rose from 135 to 139.
+
+For example, one prompt asked the models to explain why recycling matters and return the answer in a JSON object. Smol v3 replied in plain text, while Formats v4 placed its explanation under the requested key, \texttt{details}.
+
+\subsection{Transfer and retention}
+We used IFEval to assess how well MiniPLE followed instructions beyond our local tests. Under strict prompt-level scoring, a response must satisfy all the constraints that IFEval checks for that prompt. Of the 541 prompts, Base passed 117, Smol v3 passed 101 and Formats v4 passed 124.
+
+\input{sec/ifeval}
+The second stage reversed the decline observed after the first round of fine-tuning. Formats v4 passed 23 more prompts than Smol v3 and seven more than Base, giving it the highest strict prompt accuracy of the three models (Table~\ref{tab:scores}). These differences correspond to gains of 4.25 and 1.29 percentage points, respectively.
+
+To understand where performance changed, we examined individual constraints. For example, when asked to enclose the entire response in quotation marks, v4 succeeded in 15 of 41 cases, compared with none for Base. Conversely, v4 included all required keywords in 11 of 39 cases, compared with 32 for Base. Across all 834 individual checks, v4 passed 275 and Base passed 286. The two measures can move in different directions because a prompt with several unmet constraints still counts as a single failed prompt.
+
+\textbf{Retention.} We also evaluated whether fine-tuning affected MiniPLE's general reasoning skills. Compared with Base, v4 scored 2.56 percentage points higher on ARC-Challenge and 5.22 points lower on ARC-Easy~\cite{arc}. Scores on HellaSwag~\cite{hellaswag} and PIQA~\cite{piqa} changed by less than one point each.
+
+\subsection{Limitations and conclusion}
+
+We used IFEval to assess MiniPLE's ability to follow a wide range of instructions. By analysing the results of Smol v3, we identified specific areas for improvement and designed a second stage of fine-tuning to address them.
+
+Overall, our results show that a two-stage supervised fine-tuning approach can improve MiniPLE's ability to follow complex instructions. Formats v4 improved performance on five of the seven targeted formats, achieving the largest gains on quotation marks and JSON. It also achieved the highest strict prompt accuracy on IFEval among the three models, while maintaining comparable performance on most general reasoning benchmarks.
+
+These findings highlight the importance of aligning training data with the specific behaviours expected from language models.
+
+Our results show how analysing the constraints a model struggles with can guide the design of training examples that help it follow complex instructions more closely.

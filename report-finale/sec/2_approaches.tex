@@ -1,0 +1,18 @@
+\section{Evaluated Approaches}
+\subsection{From paraphrases to open-ended tasks}
+Our first experiment investigated whether rephrasing prompts could improve MiniPLE's instruction-following capabilities. We wanted to see whether training on paraphrases would help MiniPLE generalise to unfamiliar wording. We fine-tuned two copies of the base model on the same 2,146 tasks from Unnatural Instructions~\cite{honovich2023}, keeping the expected answers fixed and changing only the phrasing of the prompts.
+
+The model trained on the original instructions passed 56 of 541 IFEval prompts (10.35\%), while the one trained on paraphrases passed 75 (13.86\%). Although paraphrasing yielded 19 additional successes, both models performed worse than the base model, which passed 117 prompts (21.63\%).
+
+These results suggested that rephrasing alone was insufficient. We therefore shifted our focus towards open-ended tasks requiring the model to satisfy multiple constraints simultaneously, restarting from the original MiniPLE Base checkpoint.
+
+\subsection{Two stages of supervised fine-tuning}
+\textbf{Smol v3.} We fine-tuned MiniPLE on open-ended prompts from Smol-Constraints, a subset of SmolTalk~\cite{smoltalk}. We verified that each reference answer met all constraints and excluded 974 candidates whose wording overlapped with IFEval. We grouped similar tasks before splitting the data and reserved 1,242 examples each for validation and testing. Prioritising rare constraints, we selected 8,200 training examples, of which 6,290 combined multiple requirements.
+
+\textbf{Formats v4.} We found that 259 of the 440 responses from Smol v3 that failed IFEval violated at least one formatting requirement concerning structure, capitalisation, punctuation or length. Guided by this analysis, we selected seven constraints for further training, with 300 examples each. These covered uppercase text, quotation marks, the omission of commas, JSON objects, placeholders, word counts and keyword frequency.
+
+We checked each adapted answer and kept it in the same split as the original. To preserve performance on open-ended tasks, we mixed the 2,100 adapted training examples with 2,100 unchanged ones. The validation and test sets each contained 28 examples per type and 196 unchanged prompts.
+
+\textbf{Training objective.} In both stages, we adopted a chat-based format to distinguish user prompts from assistant responses. We applied an assistant-only loss mask, computing cross-entropy exclusively on the response tokens and the end-of-response marker. This allowed the model to use the prompt as context while focusing the learning process on generating the desired answer.
+
+Before each training stage, we conducted a small-scale overfitting test on 16 examples to verify the correctness of the training pipeline.

@@ -1,0 +1,24 @@
+\begin{figure}[t]
+\centering
+\small\setlength{\tabcolsep}{2pt}
+% Ogni barra rappresenta i successi su 28 prove, con 4 pt per successo.
+\definecolor{formatblue}{RGB}{16,92,155}
+\newcommand{\formatrow}[3]{%
+  #1 & \makebox[112pt][l]{%
+    \smash{\rlap{\textcolor{black!55}{\rule[4pt]{\dimexpr 4pt*#2\relax}{3pt}}}}%
+    \smash{\textcolor{formatblue}{\rule{\dimexpr 4pt*#3\relax}{3pt}}}} &
+  #2 & \textcolor{formatblue}{\textbf{#3}}\\}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l@{\hspace{4pt}}lrr@{}}
+Format & Passes out of 28 & v3 & \textcolor{formatblue}{\textbf{v4}}\\
+\midrule
+\formatrow{Quotation marks}{0}{23}
+\formatrow{JSON}{0}{19}
+\formatrow{Placeholders}{1}{18}
+\formatrow{Uppercase}{0}{12}
+\formatrow{No commas}{1}{4}
+\formatrow{Word count}{16}{14}
+\formatrow{Keyword frequency}{3}{3}
+\end{tabular*}
+\caption{Local test passes by format for Smol v3 (upper bars) and Formats v4 (lower bars). Each format has 28 prompts.}
+\label{fig:formats}
+\end{figure}
